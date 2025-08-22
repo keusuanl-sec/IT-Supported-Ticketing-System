@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Automated Ticketing System</title>
+    <link rel="stylesheet" href="../static/style.css">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,500,600" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css" integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS" crossorigin="anonymous">
+  </head>
+  <body>
+
+      <div class="jumbotron">
+        <h1>IT Supported Ticketing System</h1>
+      </div>
+
+    <section>
+    <div class="row">
+      <div class = "col-md-6">
+        <div class="container">
+          <div class="card text-white bg-dark">
+            <div class="card-body">
+              <form action="" method="post">
+                {{form.hidden_tag()}}
+
+                <p>
+                  {{form.user_string.label}}
+                  {{form.user_string(size=250, class="form-control", rows=8)}}
+                </p>
+                <p>{{ form.submit(class="btn btn-primary") }}</p>
+              </form>
+
+              <h3>Assignee:</h3>
+              <p>Through Logistic Regression: {{result[0]}}</p>
+              <p>Through Linear SVC: {{result[1]}}</p>
+              <p>Through Decision Trees: {{result[2]}}</p>
+              <p>Through Random Forest: {{result[3]}}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class = "col-md-6">
+        <div class="container">
+          <img style="width:100%; height:100%;" src="../static/images/accuracy_chart.png" alt="Accuracy chart">
+        </div>
+      </div>
+</div>
+    </section>
+
+  <section>
+    <div class="container">
+      <h2>The Inspiration:</h2>
+      <p>
+        Due to the rise of usage of virtual systems, support ticket systems
+        have come into prominence. Addressing the issue tickets to appropriate
+        person or unit in the support team has critical importance in order
+        to provide improved end user satisfaction while ensuring better
+        allotment of support recourses. The assignment of help ticket to
+        appropriate group is still manually performed. Especially at large
+        organizations, the manual assignment is not applicable sufficiently.
+        It is time consuming and requires human efforts. There may be
+        mistakes due to human errors. Also resource consumption is carried
+        out ineffectively because of the misaddressing. On the other hand,
+        manual assignment increases the response time which result in end
+        user satisfaction deterioration. In this study, an extension to ITS
+        for auto-addressing the issue ticket to the relevant person or unit
+        in support team is proposed.
+      </p>
+      <h2> What it does?</h2>
+      <p>
+        A ticketing system streamlines, centralizes and manages all your IT
+        tickets. Take email requests and transform them into service tickets
+        automatically. From the initial ticket request and creation to
+        resolution and closure ticketing system software helps you through
+        every stage. In the support process, incoming new tickets are
+        analyzed and assessed by organization's support teams in order to
+        fulfill the ticket request. In a large organization, better allocation
+        and effective usage of the valuable support resources is directly
+        results in substantial cost cuts.
+      </p>
+      <h2>How we built it?</h2>
+      <p>
+          In this system, machine learning techniques and other algorithms which
+          proven performance in text processing are used. Machine learning
+          algorithms used are Logistic Regression, Linear SVC, SGD classifier,
+          Multinomial NB, Decision trees and Random Forest algorithm. NLP is used
+          in preprocessing the data.
+        </p>
+        <h2>Built With...</h2>
+        <p>
+          <a href="https://docs.python.org/" class="btn btn-secondary" role="button" target="_blank">Python</a>
+          <a href="http://scikit-learn.org/stable/documentation.html" class="btn btn-secondary" role="button" target="_blank">Machine learning</a>
+          <a href="https://www.nltk.org/" class="btn btn-secondary" role="button" target="_blank">NLP</a>
+          <a href="https://docs.opencv.org/2.4/index.html" class="btn btn-secondary" role="button" target="_blank">openCV</a>
+          <a href="https://getbootstrap.com/docs/4.2/getting-started/introduction/" class="btn btn-secondary" role="button" target="_blank">Bootstrap</a>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5" class="btn btn-secondary" role="button" target="_blank">HTML5</a>
+        </p>
+        <h2>Try it out on GitHub</h2>
+        <p>
+          <a target="_blank" title="https://github.com/sanchitagujral98/IT-supported-ticketing-system" rel="nofollow" href="https://github.com/sanchitagujral98/IT-supported-ticketing-system">
+            <span>Here</span>
+          </a>
+        </p>
+        <hr size=4 noshade>
+      </div>
+    </section>
+<section>
+  <div class="jumbotron">
+    <div class="container">
+      <h1 id="madeby">Created By</h1>
+      <img src="../static/images/sanchita.jpg" class="img_class">
+      <a href="https://www.linkedin.com/in/sanchitagujral98/" target="_blank"><h4>Sanchita Gujral</h4></a>
+    </div>
+  </div>
+</section>
+</body>
+</html>
